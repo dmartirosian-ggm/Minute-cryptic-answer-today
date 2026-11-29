@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-29",
+  "clue": "Complain about Facebook’s company: “It makes your personal info public!”",
+  "answer": "NAME TAG",
+  "enumeration": [
+    4,
+    3
+  ],
+  "par": 3,
+  "setter": "Cory Calhoun",
+  "definition": [
+    "It makes your personal info public"
+  ],
+  "indicators": [
+    "about"
+  ],
+  "fodder": [
+    "Complain",
+    "Facebook’s company"
+  ],
+  "clueTypes": [
+    "container"
+  ],
+  "video": "https://youtu.be/FXG20FGCXI4",
+  "solveCount": 39981,
+  "fetchedAt": "2026-11-29T13:13:27.626Z"
+}
