@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-30",
+  "clue": "Candle burnt at both ends - worked into the ground",
+  "answer": "LAND",
+  "enumeration": [
+    4
+  ],
+  "par": 2,
+  "setter": "jojo!",
+  "definition": [
+    "the ground"
+  ],
+  "indicators": [
+    "burnt at both ends",
+    "worked into"
+  ],
+  "fodder": [
+    "Candle"
+  ],
+  "clueTypes": [
+    "anagram",
+    "deletion"
+  ],
+  "video": "https://youtu.be/jGVVMJIVvPU",
+  "solveCount": 61829,
+  "fetchedAt": "2026-11-30T15:13:10.127Z"
+}
