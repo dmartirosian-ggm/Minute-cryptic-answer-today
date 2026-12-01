@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "clue": "Baggage handler from airport terminal heist stealing notorious, big artwork?",
+  "answer": "THERAPIST",
+  "enumeration": [
+    9
+  ],
+  "par": 3,
+  "setter": "Q-Tip with Liam",
+  "definition": [
+    "Baggage handler"
+  ],
+  "indicators": [
+    "terminal",
+    "stealing"
+  ],
+  "fodder": [
+    "airport",
+    "heist",
+    "notorious, big artwork?"
+  ],
+  "clueTypes": [
+    "container",
+    "selection"
+  ],
+  "video": "https://youtu.be/Vb9Zk3PblvY",
+  "solveCount": 68368,
+  "fetchedAt": "2026-12-01T22:28:52.492Z"
+}
