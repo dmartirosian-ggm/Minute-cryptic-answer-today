@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-02",
+  "clue": "Old wrestler, needing eyeglasses, reluctantly faces titleholder",
+  "answer": "OWNER",
+  "enumeration": [
+    5
+  ],
+  "par": 2,
+  "setter": "Liam Runnalls",
+  "definition": [
+    "titleholder"
+  ],
+  "indicators": [
+    "faces"
+  ],
+  "fodder": [
+    "Old wrestler, needing eyeglasses, reluctantly"
+  ],
+  "clueTypes": [
+    "selection"
+  ],
+  "video": "https://youtu.be/yqUbpSwOOQ0",
+  "solveCount": 31430,
+  "fetchedAt": "2026-12-02T09:16:26.507Z"
+}
