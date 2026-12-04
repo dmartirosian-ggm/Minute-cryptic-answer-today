@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "clue": "Unflustered nurses rearranged ICU for 20 on the table?",
+  "answer": "CALCIUM",
+  "enumeration": [
+    7
+  ],
+  "par": 3,
+  "setter": "Steve Knight",
+  "definition": [
+    "20 on the table?"
+  ],
+  "indicators": [
+    "nurses",
+    "rearranged"
+  ],
+  "fodder": [
+    "Unflustered",
+    "ICU"
+  ],
+  "clueTypes": [
+    "anagram",
+    "container"
+  ],
+  "video": "https://youtu.be/JnHIUYu2RrM",
+  "solveCount": 14359,
+  "fetchedAt": "2026-12-04T05:07:14.204Z"
+}
