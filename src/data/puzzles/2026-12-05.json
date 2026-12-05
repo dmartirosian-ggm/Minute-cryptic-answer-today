@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-05",
+  "clue": "Republican aunt ignores uncle's left-wing outburst",
+  "answer": "RANT",
+  "enumeration": [
+    4
+  ],
+  "par": 2,
+  "setter": "Liam Runnalls",
+  "definition": [
+    "outburst"
+  ],
+  "indicators": [
+    "ignores",
+    "left-wing"
+  ],
+  "fodder": [
+    "Republican",
+    "aunt",
+    "uncle"
+  ],
+  "clueTypes": [
+    "deletion",
+    "selection"
+  ],
+  "video": "https://youtu.be/i3kNfHIBBxE",
+  "solveCount": 43691,
+  "fetchedAt": "2026-12-05T13:12:33.311Z"
+}
