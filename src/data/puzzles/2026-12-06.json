@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-06",
+  "clue": "I dipped into my savings?",
+  "answer": "MONEY",
+  "enumeration": [
+    5
+  ],
+  "par": 2,
+  "setter": "Cole Baron",
+  "definition": [
+    "savings?"
+  ],
+  "indicators": [
+    "dipped into"
+  ],
+  "fodder": [
+    "I",
+    "my"
+  ],
+  "clueTypes": [
+    "container"
+  ],
+  "video": "https://youtu.be/LulTu_jF9Nw",
+  "solveCount": 42158,
+  "fetchedAt": "2026-12-06T13:15:37.005Z"
+}
