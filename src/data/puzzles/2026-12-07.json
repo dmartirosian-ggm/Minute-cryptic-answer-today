@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-07",
+  "clue": "Family film classic loses copyright protection, finally plagiarisable?",
+  "answer": "LASSIE",
+  "enumeration": [
+    6
+  ],
+  "par": 2,
+  "setter": "Liam Runnalls",
+  "definition": [
+    "Family film"
+  ],
+  "indicators": [
+    "loses copyright protection",
+    "finally"
+  ],
+  "fodder": [
+    "classic",
+    "plagiarisable"
+  ],
+  "clueTypes": [
+    "deletion",
+    "selection"
+  ],
+  "video": "https://youtu.be/M1Q4DoyKK8s",
+  "solveCount": 53655,
+  "fetchedAt": "2026-12-07T15:02:17.344Z"
+}
