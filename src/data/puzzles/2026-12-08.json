@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-08",
+  "clue": "Ancient ruins include what’s left of Stonehenge, for example",
+  "answer": "INSTANCE",
+  "enumeration": [
+    8
+  ],
+  "par": 3,
+  "setter": "LCameron",
+  "definition": [
+    "example"
+  ],
+  "indicators": [
+    "ruins",
+    "include",
+    "what’s left of"
+  ],
+  "fodder": [
+    "Ancient",
+    "Stonehenge"
+  ],
+  "clueTypes": [
+    "anagram",
+    "container",
+    "selection"
+  ],
+  "video": "https://youtu.be/r8lA5RbWl4k",
+  "solveCount": 52305,
+  "fetchedAt": "2026-12-08T15:24:05.114Z"
+}
