@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "clue": "Slightly shifted what is budgeted after Q3 loss?",
+  "answer": "BUDGED",
+  "enumeration": [
+    6
+  ],
+  "par": 2,
+  "setter": "Liam Runnalls",
+  "definition": [
+    "Slightly shifted"
+  ],
+  "indicators": [
+    "after Q3 loss"
+  ],
+  "fodder": [
+    "budgeted"
+  ],
+  "clueTypes": [
+    "deletion"
+  ],
+  "video": "https://youtu.be/56FRmrg96Rk",
+  "solveCount": 62195,
+  "fetchedAt": "2026-12-09T17:49:01.876Z"
+}
