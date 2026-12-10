@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-10",
+  "clue": "Key striker taking Germany past Finland on the scoreboard?",
+  "answer": "FINGER",
+  "enumeration": [
+    6
+  ],
+  "par": 2,
+  "setter": "Chris H and Liam",
+  "definition": [
+    "Key striker"
+  ],
+  "indicators": [
+    "taking",
+    "past",
+    "on the scoreboard"
+  ],
+  "fodder": [
+    "Germany",
+    "Finland"
+  ],
+  "clueTypes": [],
+  "video": "https://youtu.be/O7lrkF-0nMw",
+  "solveCount": 66360,
+  "fetchedAt": "2026-12-10T19:29:41.055Z"
+}
