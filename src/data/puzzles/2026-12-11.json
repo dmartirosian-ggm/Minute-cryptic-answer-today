@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-11",
+  "clue": "Flip from season to season on a podcast?",
+  "answer": "SOMERSAULT",
+  "enumeration": [
+    10
+  ],
+  "par": 3,
+  "setter": "Bluejay",
+  "definition": [
+    "Flip"
+  ],
+  "indicators": [
+    "on a podcast"
+  ],
+  "fodder": [
+    "season",
+    "to season"
+  ],
+  "clueTypes": [
+    "homophone"
+  ],
+  "video": "https://youtu.be/RVRm8ltKc_c",
+  "solveCount": 59906,
+  "fetchedAt": "2026-12-11T20:43:11.038Z"
+}
