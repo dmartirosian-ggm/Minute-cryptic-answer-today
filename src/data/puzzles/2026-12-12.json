@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-12",
+  "clue": "Briefly and outrageously manspread?",
+  "answer": "AMPERSAND",
+  "enumeration": [
+    9
+  ],
+  "par": 3,
+  "setter": "Ganondorf",
+  "definition": [
+    "Briefly and"
+  ],
+  "indicators": [
+    "outrageously"
+  ],
+  "fodder": [
+    "manspread"
+  ],
+  "clueTypes": [
+    "anagram"
+  ],
+  "video": "https://youtu.be/g1Hiud206fc",
+  "solveCount": 55561,
+  "fetchedAt": "2026-12-12T19:29:00.935Z"
+}
