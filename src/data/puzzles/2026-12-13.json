@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-13",
+  "clue": "Label catches Pink deleting her latest recording",
+  "answer": "TAPING",
+  "enumeration": [
+    6
+  ],
+  "par": 2,
+  "setter": "Liam Runnalls",
+  "definition": [
+    "recording"
+  ],
+  "indicators": [
+    "catches",
+    "deleting her latest"
+  ],
+  "fodder": [
+    "Label",
+    "Pink"
+  ],
+  "clueTypes": [
+    "container",
+    "deletion"
+  ],
+  "video": "https://youtu.be/6aAzwjnTRRY",
+  "solveCount": 55796,
+  "fetchedAt": "2026-12-13T18:58:20.572Z"
+}
