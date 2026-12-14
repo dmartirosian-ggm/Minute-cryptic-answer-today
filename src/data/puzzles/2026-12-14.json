@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-14",
+  "clue": "Noticed washhouse without water. No use going back",
+  "answer": "SAW",
+  "enumeration": [
+    3
+  ],
+  "par": 2,
+  "setter": "Chris H",
+  "definition": [
+    "Noticed"
+  ],
+  "indicators": [
+    "without",
+    "No",
+    "going back"
+  ],
+  "fodder": [
+    "washhouse",
+    "water.",
+    "use"
+  ],
+  "clueTypes": [
+    "reversal",
+    "deletion"
+  ],
+  "video": "https://youtu.be/iZgq7Hj0SZA",
+  "solveCount": 74767,
+  "fetchedAt": "2026-12-14T20:41:52.117Z"
+}
