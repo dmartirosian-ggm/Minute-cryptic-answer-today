@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "clue": "Secure after distress!",
+  "answer": "RESCUE",
+  "enumeration": [
+    6
+  ],
+  "par": 2,
+  "setter": "Noah Eliot",
+  "definition": [
+    "Secure after distress!"
+  ],
+  "indicators": [
+    "after distress"
+  ],
+  "fodder": [
+    "Secure"
+  ],
+  "clueTypes": [
+    "anagram"
+  ],
+  "video": "https://youtu.be/37bYn1STImc",
+  "solveCount": 30978,
+  "fetchedAt": "2026-12-15T08:49:38.914Z"
+}
