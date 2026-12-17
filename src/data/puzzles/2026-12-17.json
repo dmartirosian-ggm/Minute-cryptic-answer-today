@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-17",
+  "clue": "Distraction leads to deadline elapsing and boy’s grade worsening?",
+  "answer": "DECOY",
+  "enumeration": [
+    5
+  ],
+  "par": 2,
+  "setter": "Noah Eliot",
+  "definition": [
+    "Distraction"
+  ],
+  "indicators": [
+    "leads to",
+    "grade worsening?"
+  ],
+  "fodder": [
+    "deadline elapsing",
+    "boy"
+  ],
+  "clueTypes": [
+    "selection"
+  ],
+  "video": "https://youtu.be/VyInVXCtPtg",
+  "solveCount": 32575,
+  "fetchedAt": "2026-12-17T10:53:31.052Z"
+}
