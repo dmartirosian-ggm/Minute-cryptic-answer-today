@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-18",
+  "clue": "Blushing woman’s engagement jewellery is a distraction",
+  "answer": "RED HERRING",
+  "enumeration": [
+    3,
+    7
+  ],
+  "par": 3,
+  "setter": "Dunc with Liam",
+  "definition": [
+    "a distraction"
+  ],
+  "indicators": [],
+  "fodder": [
+    "Blushing",
+    "woman’s",
+    "engagement jewellery"
+  ],
+  "clueTypes": [],
+  "video": "https://youtu.be/lyTFufyjQfQ",
+  "solveCount": 31885,
+  "fetchedAt": "2026-12-18T10:27:59.011Z"
+}
