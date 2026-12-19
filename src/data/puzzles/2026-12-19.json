@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-19",
+  "clue": "“Jeez!” exclaimed after spine finally cracked in morning routine?",
+  "answer": "EGG",
+  "enumeration": [
+    3
+  ],
+  "par": 2,
+  "setter": "Patrick K",
+  "definition": [
+    "cracked in morning routine?"
+  ],
+  "indicators": [
+    "exclaimed",
+    "after",
+    "finally"
+  ],
+  "fodder": [
+    "Jeez",
+    "spine"
+  ],
+  "clueTypes": [
+    "homophone",
+    "selection"
+  ],
+  "video": "https://youtu.be/1isL1DVrnMU",
+  "solveCount": 32602,
+  "fetchedAt": "2026-12-19T09:57:52.225Z"
+}
