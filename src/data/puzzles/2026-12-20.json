@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-20",
+  "clue": "Silver lining of Oedipus complex? No, nothing",
+  "answer": "UPSIDE",
+  "enumeration": [
+    6
+  ],
+  "par": 2,
+  "setter": "Noah Eliot",
+  "definition": [
+    "Silver lining"
+  ],
+  "indicators": [
+    "complex",
+    "No"
+  ],
+  "fodder": [
+    "Oedipus",
+    "nothing"
+  ],
+  "clueTypes": [
+    "anagram",
+    "deletion"
+  ],
+  "video": "https://youtu.be/gqAHFCYNZQo",
+  "solveCount": 28182,
+  "fetchedAt": "2026-12-20T10:01:16.368Z"
+}
