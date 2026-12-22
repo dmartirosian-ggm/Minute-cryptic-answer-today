@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-22",
+  "clue": "Homie on the west side texted you “What’s up, dog?”",
+  "answer": "HUSKY",
+  "enumeration": [
+    5
+  ],
+  "par": 2,
+  "setter": "LCameron and Liam",
+  "definition": [
+    "dog"
+  ],
+  "indicators": [
+    "on the west side",
+    "texted"
+  ],
+  "fodder": [
+    "Homie",
+    "you",
+    "What’s up"
+  ],
+  "clueTypes": [
+    "selection"
+  ],
+  "video": "https://youtu.be/hWLIRnXXehQ",
+  "solveCount": 34399,
+  "fetchedAt": "2026-12-22T11:22:10.750Z"
+}
