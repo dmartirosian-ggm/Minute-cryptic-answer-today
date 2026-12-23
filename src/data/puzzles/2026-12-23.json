@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-23",
+  "clue": "Citizen yelling \"CAKE!!\" starts the French Revolution",
+  "answer": "CYCLE",
+  "enumeration": [
+    5
+  ],
+  "par": 2,
+  "setter": "Elle",
+  "definition": [
+    "Revolution"
+  ],
+  "indicators": [
+    "starts",
+    "French"
+  ],
+  "fodder": [
+    "Citizen yelling \"CAKE!!\"",
+    "the"
+  ],
+  "clueTypes": [
+    "selection"
+  ],
+  "video": "https://youtu.be/cF12q8RIC0g",
+  "solveCount": 35524,
+  "fetchedAt": "2026-12-23T11:21:55.280Z"
+}
