@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-24",
+  "clue": "Turtle dove heads away, flying to the one who sent it?",
+  "answer": "TRUE LOVE",
+  "enumeration": [
+    4,
+    4
+  ],
+  "par": 3,
+  "setter": "Members: James and Ollie",
+  "definition": [
+    "to the one who sent it?"
+  ],
+  "indicators": [
+    "heads away,",
+    "flying"
+  ],
+  "fodder": [
+    "Turtle dove"
+  ],
+  "clueTypes": [
+    "anagram",
+    "deletion"
+  ],
+  "video": "https://youtu.be/-kfPYt6R0Wo",
+  "solveCount": 37635,
+  "fetchedAt": "2026-12-24T11:22:05.291Z"
+}
