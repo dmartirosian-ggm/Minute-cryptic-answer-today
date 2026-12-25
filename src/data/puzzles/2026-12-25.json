@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-25",
+  "clue": "Present eaten by the reindeer",
+  "answer": "HERE",
+  "enumeration": [
+    4
+  ],
+  "par": 2,
+  "setter": "Kimi Cabrera with Liam",
+  "definition": [
+    "Present"
+  ],
+  "indicators": [
+    "eaten by"
+  ],
+  "fodder": [
+    "the reindeer"
+  ],
+  "clueTypes": [
+    "hidden"
+  ],
+  "video": "https://youtu.be/0eo2GGTADVQ",
+  "solveCount": 37692,
+  "fetchedAt": "2026-12-25T11:26:59.842Z"
+}
