@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "clue": "How to gain everyone's respect",
+  "answer": "HALLOW",
+  "enumeration": [
+    6
+  ],
+  "par": 2,
+  "setter": "Rusty Lee",
+  "definition": [
+    "respect"
+  ],
+  "indicators": [
+    "to gain"
+  ],
+  "fodder": [
+    "How",
+    "everyone"
+  ],
+  "clueTypes": [
+    "container"
+  ],
+  "video": "https://youtu.be/FImSS-odXVo",
+  "solveCount": 31782,
+  "fetchedAt": "2026-12-26T10:54:47.088Z"
+}
