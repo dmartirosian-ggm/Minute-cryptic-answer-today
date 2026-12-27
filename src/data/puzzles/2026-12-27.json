@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-27",
+  "clue": "Bum cracks extremely soapy and fresh",
+  "answer": "SASSY",
+  "enumeration": [
+    5
+  ],
+  "par": 2,
+  "setter": "Abdul K",
+  "definition": [
+    "fresh"
+  ],
+  "indicators": [
+    "cracks",
+    "extremely"
+  ],
+  "fodder": [
+    "Bum",
+    "soapy"
+  ],
+  "clueTypes": [
+    "container",
+    "selection"
+  ],
+  "video": "https://youtu.be/VRetXjt1ijM",
+  "solveCount": 31308,
+  "fetchedAt": "2026-12-27T11:04:22.835Z"
+}
