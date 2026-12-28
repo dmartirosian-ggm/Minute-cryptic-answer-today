@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-28",
+  "clue": "Private investigator vanishes while tampering with empirical evidence for God?",
+  "answer": "MIRACLE",
+  "enumeration": [
+    7
+  ],
+  "par": 3,
+  "setter": "Noah Eliot with Liam",
+  "definition": [
+    "evidence for God?"
+  ],
+  "indicators": [
+    "vanishes",
+    "while tampering with"
+  ],
+  "fodder": [
+    "Private investigator",
+    "empirical"
+  ],
+  "clueTypes": [
+    "anagram",
+    "deletion"
+  ],
+  "video": "https://youtu.be/Vlqrt99PA-U",
+  "solveCount": 43774,
+  "fetchedAt": "2026-12-28T12:56:56.847Z"
+}
