@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-30",
+  "clue": "Schoolboy gets the stuffing knocked out of him boxing heavyweight Rocky?",
+  "answer": "STONY",
+  "enumeration": [
+    5
+  ],
+  "par": 2,
+  "setter": "Members: James and Ollie",
+  "definition": [
+    "Rocky"
+  ],
+  "indicators": [
+    "gets the stuffing knocked out of him",
+    "boxing"
+  ],
+  "fodder": [
+    "Schoolboy",
+    "heavyweight"
+  ],
+  "clueTypes": [
+    "container",
+    "deletion"
+  ],
+  "video": "https://youtu.be/vOXYxrxrw_4",
+  "solveCount": 36932,
+  "fetchedAt": "2026-12-30T11:45:41.114Z"
+}
