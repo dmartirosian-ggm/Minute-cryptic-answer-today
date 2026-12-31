@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "clue": "It may end explosively!",
+  "answer": "DYNAMITE",
+  "enumeration": [
+    8
+  ],
+  "par": 3,
+  "setter": "Ramki Krishnan",
+  "definition": [
+    "It may end explosively!"
+  ],
+  "indicators": [
+    "explosively"
+  ],
+  "fodder": [
+    "It may end"
+  ],
+  "clueTypes": [
+    "anagram"
+  ],
+  "video": "https://youtu.be/nwa-Xin2WvA",
+  "solveCount": 42633,
+  "fetchedAt": "2026-12-31T12:08:45.618Z"
+}
