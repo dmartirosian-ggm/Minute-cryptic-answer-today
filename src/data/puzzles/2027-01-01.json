@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "clue": "Shocking swimmers going around jetty, more likely to drift off",
+  "answer": "SLEEPIER",
+  "enumeration": [
+    8
+  ],
+  "par": 3,
+  "setter": "Liam Runnalls",
+  "definition": [
+    "more likely to drift off"
+  ],
+  "indicators": [
+    "going around"
+  ],
+  "fodder": [
+    "Shocking swimmers",
+    "jetty,"
+  ],
+  "clueTypes": [
+    "reversal"
+  ],
+  "video": "https://youtu.be/iuUt9MBDXKg",
+  "solveCount": 32866,
+  "fetchedAt": "2027-01-01T12:37:37.837Z"
+}
