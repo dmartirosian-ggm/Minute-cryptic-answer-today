@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "clue": "Better not tease outspoken influencer?",
+  "answer": "BEER",
+  "enumeration": [
+    4
+  ],
+  "par": 2,
+  "setter": "Liam and LCameron",
+  "definition": [
+    "influencer?"
+  ],
+  "indicators": [
+    "not",
+    "outspoken"
+  ],
+  "fodder": [
+    "Better",
+    "tease"
+  ],
+  "clueTypes": [
+    "homophone",
+    "deletion"
+  ],
+  "video": "https://youtu.be/Qsn_0QCD1Es",
+  "solveCount": 34257,
+  "fetchedAt": "2027-01-02T11:18:42.892Z"
+}
